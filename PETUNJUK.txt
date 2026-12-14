@@ -1,0 +1,12 @@
+SERI RASA — WEBSITE REVISI SESUAI REFERENSI
+
+1. Ekstrak seluruh isi ZIP ke satu folder. Jangan pisahkan file HTML dari folder pages dan assets.
+2. Buka index.html untuk menjalankan website.
+3. Dari halaman Menu, klik tombol Premium untuk membuka premium.html atau Standar untuk membuka standar.html.
+4. Pada halaman Kemasan Standar, tombol Kemasan Premium membuka halaman premium.html dan tombol Menu kembali ke menu.html.
+5. Pada halaman Kemasan Premium, tombol Kemasan Standar membuka halaman standar.html dan tombol Menu kembali ke menu.html.
+6. Area klik transparan sudah diperkuat untuk mouse dan layar sentuh. Navigasi utama, kategori, dan tombol pesan yang memiliki tautan langsung tetap aktif.
+7. Untuk varian yang belum memiliki tautan produk langsung, tombol Pesan disini membuka pencarian Shopee berdasarkan nama produk, bukan halaman produk spesifik.
+8. Beranda memiliki banner video MP4 yang diputar otomatis, tanpa suara, dan berulang. File video berada di assets/serirasa-hero.mp4. Video ini merupakan animasi dari aset visual yang tersedia, bukan rekaman produk asli.
+
+PENTING: Unggah seluruh isi folder hasil ekstrak ke hosting secara utuh agar jalur pages/ dan assets/ tetap terbaca.
