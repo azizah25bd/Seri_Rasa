@@ -1,0 +1,43 @@
+SERI RASA — WEBSITE REVISI ANIMASI & RESPONSIF
+
+STRUKTUR HALAMAN
+- index.html: COVER/pembuka tersendiri, tidak sama dengan Beranda.
+- beranda.html: Beranda utama, dengan header navigasi, video produk, judul, tagline, CTA, lalu bagian keunggulan, best seller, Tentang Kami, dan footer.
+- menu.html: halaman pilihan Premium dan Standar.
+- premium.html: detail kemasan Premium.
+- standar.html: detail kemasan Standar.
+- tentang.html: profil dan cerita Seri Rasa.
+- kontak.html: kontak dan lokasi usaha.
+
+ANIMASI & RESPONSIVITAS
+- Video pada cover dan Beranda menggunakan autoplay, muted, loop, playsinline.
+- Jika autoplay diblokir browser HP, tombol “Putar video” akan muncul.
+- Cover memiliki animasi masuk pada logo, judul, video, dan tombol navigasi.
+- Beranda memiliki animasi masuk pada judul, tagline, CTA, serta video yang bergerak.
+- Halaman Menu, Premium, Standar, Tentang Kami, dan Kontak memiliki animasi masuk, kilau dekoratif, dan efek sorot kartu produk yang tidak menutupi tombol.
+- Animasi mengikuti pengaturan Reduce Motion perangkat.
+- Lebar gambar dibatasi ke viewport agar tidak menimbulkan scroll horizontal.
+- Ruang pendek di bawah footer diisi warna footer, bukan ruang putih/cream kosong.
+
+CATATAN DESAIN
+Halaman Menu, Premium, Standar, Tentang Kami, Kontak, serta sebagian isi Beranda masih menggunakan komposisi Canva yang diekspor sebagai satu gambar PNG. Karena elemen di dalam PNG sudah menyatu, animasi objek satu per satu seperti di Canva belum dapat dipulihkan dari PNG tersebut. Revisi ini menambahkan animasi visual di atas komposisi tanpa mengubah isi desain, area tautan, dan hotspot.
+
+GOOGLE ANALYTICS
+Measurement ID: G-Y1YG62LFZC
+Kode Google Analytics dipertahankan pada setiap halaman HTML, termasuk index.html.
+
+LINK YANG DIPERTAHANKAN
+- Link Google Maps pada halaman yang sudah memilikinya tidak diubah.
+- Link media sosial dan tombol pemesanan yang sudah ada dipertahankan.
+
+CARA UPLOAD KE GITHUB PAGES
+1. Unduh ZIP revisi ini, lalu ekstrak.
+2. Buka folder hasil ekstrak Seri_Rasa-main.
+3. Pilih SELURUH ISI folder tersebut: semua file HTML, PETUNJUK.txt, folder assets, dan folder pages.
+4. Upload seluruh isi tersebut ke root repository GitHub, bukan folder luarnya dan bukan file ZIP.
+5. Jika GitHub bertanya apakah file lama akan diganti, pilih Replace/Commit changes.
+6. Pastikan Settings > Pages tetap menggunakan Deploy from a branch, branch main, folder /(root).
+7. Tunggu proses deployment selesai, lalu buka URL website dan lakukan hard refresh.
+
+PENTING
+Jangan menghapus folder assets atau pages. Semua gambar, poster, video, CSS, dan JavaScript yang diperlukan website berada di dalam kedua folder tersebut.
