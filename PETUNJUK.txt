@@ -1,0 +1,25 @@
+SERI RASA — WEBSITE REVISI
+
+Isi paket:
+- index.html: pengarah ke halaman beranda.
+- beranda.html: beranda dengan video banner otomatis (muted, loop, playsinline).
+- menu.html: halaman pilihan menu.
+- premium.html: halaman Kemasan Premium.
+- standar.html: halaman Kemasan Standar sesuai referensi desain.
+- tentang.html dan kontak.html: halaman informasi.
+- pages/: seluruh gambar halaman dan poster video.
+- assets/serirasa-hero.mp4: video banner beranda.
+
+ANIMASI:
+Efek masuk Pop diterapkan pada semua halaman HTML utama dengan skala membesar dan overshoot ringan, terinspirasi dari Page Animations > Pop di Canva. Animasi menghormati pengaturan reduced motion perangkat.
+
+GOOGLE ANALYTICS:
+Measurement ID: G-JCF59J2HG3
+Script dipasang pada beranda, menu, premium, standar, tentang, dan kontak.
+
+UPLOAD KE GITHUB:
+1. Ekstrak ZIP ini.
+2. Upload seluruh ISI folder hasil ekstrak ke root repository, bukan file ZIP-nya.
+3. Pastikan folder pages dan assets ikut ter-upload bersama file HTML.
+4. Izinkan GitHub mengganti file lama dengan file baru, lalu Commit changes ke branch main.
+5. GitHub Pages tetap memakai main / (root).
